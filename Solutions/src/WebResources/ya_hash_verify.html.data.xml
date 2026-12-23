@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{1050a349-5ddb-54c9-a1ff-a1cf40102566}</WebResourceId>
+  <Name>ya_hash_verify.html</Name>
+  <DisplayName>ハッシュ値の照合</DisplayName>
+  <WebResourceType>1</WebResourceType>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/ya_hash_verifyhtml1050A349-5DDB-54C9-A1FF-A1CF40102566</FileName>
+</WebResource>
