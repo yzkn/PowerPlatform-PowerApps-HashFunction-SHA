@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{29c4bf6d-0ec5-4ae5-a1a4-2a121d23061e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{bf2563e0-f7e7-438e-ad3e-9868b27f0b44}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{0a28f62a-4ff3-41bd-9128-0d94d9ff0ddd}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{75576261-613f-435c-a097-2698dfc03cc1}">
+                        <labels>
+                          <label description="Message" languagecode="1041" />
+                        </labels>
+                        <control id="ya_message" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_message" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{55195e28-65fe-551c-b76b-a60af59bf267}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="アルゴリズム" languagecode="1041" /></labels>
+                        <control id="ya_algorithm" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_algorithm" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{92aba805-62ee-5bd7-820e-da4659d8cf0d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="元の文を保存しない" languagecode="1041" /></labels>
+                        <control id="ya_discardmessage" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_discardmessage" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b6e46e94-a152-4440-a7a8-4101a1b74ca3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Hashed" languagecode="1041" />
+                        </labels>
+                        <control id="ya_hashed" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_hashed" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{878e6cfb-0fa4-4d21-a68d-f87e92020fb3}" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="verify" id="{b239e919-dd66-54c8-b5bf-b91d37a11a22}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="ハッシュ値の照合" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{c6519ee4-a615-5f3b-972f-3e887d57a6c2}" locklevel="0" colspan="1" rowspan="7" showlabel="false">
+                        <labels><label description="ハッシュ値の照合" languagecode="1041" /></labels>
+                        <control id="WebResource_verify" classid="{9FDF5F91-88B1-47F4-AD53-C11EFC01A01D}">
+                          <parameters>
+                            <Url>ya_hash_verify.html</Url>
+                            <PassParameters>false</PassParameters>
+                            <ShowOnMobileClient>true</ShowOnMobileClient>
+                            <Security>false</Security>
+                            <Scrolling>auto</Scrolling>
+                            <Border>false</Border>
+                            <WebResourceId>{1050a349-5ddb-54c9-a1ff-a1cf40102566}</WebResourceId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{1235eef1-dd7e-4dd7-af48-25dce14f0dac}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{01412144-982a-447b-b3c5-38dd3a3f4113}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{ca9e2470-8260-4e6e-8988-553376a87444}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{8160f9a3-a775-4f38-a06f-75574e65a105}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{489be777-9f66-4302-8e67-c74d9cf64e0b}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{1c426f70-3869-4c4a-a564-432a4cb2d3e2}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{d7e809d2-b7e8-4a40-9043-6f6f6530a660}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{e7351b8a-312d-44ae-9b4c-cde8227dc7aa}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <formLibraries>
+        <Library name="cr211_Hash.js" libraryUniqueId="{53a541f0-cb8c-4f6b-a823-2c514287e486}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="MyHash.formOnLoad" libraryName="cr211_Hash.js" handlerUniqueId="{36420965-3386-425d-b7a8-2c0659d81836}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

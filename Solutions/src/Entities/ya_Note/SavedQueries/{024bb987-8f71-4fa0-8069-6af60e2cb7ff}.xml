@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{024bb987-8f71-4fa0-8069-6af60e2cb7ff}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_message" select="1" icon="1" preview="1">
+        <row name="result" id="ya_noteid">
+          <cell name="ya_message" width="300" />
+          <cell name="ya_algorithm" width="120" />
+          <cell name="ya_hashed" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_note">
+          <attribute name="ya_noteid" />
+          <attribute name="ya_message" />
+          <attribute name="createdon" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <order attribute="createdon" descending="true" />
+          <attribute name="ya_hashed" />
+          <attribute name="ya_algorithm" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなNotes" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
